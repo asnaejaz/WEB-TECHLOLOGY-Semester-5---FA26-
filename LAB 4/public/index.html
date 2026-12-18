@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kitchenware</title>
+  </head>
+  <body>
+    <header>
+      <h1>Kitchenware</h1>
+      <p>Your destination for everyday kitchen appliances.</p>
+    </header>
+
+    <main>
+      <h2>Our Products</h2>
+
+      <p>Explore our kitchen appliances and accessories.</p>
+
+      <ul id="products-container">
+        <p>Products loading...</p>
+      </ul>
+
+      <script>
+        async function loadProducts() {
+          const container = document.getElementById("products-container");
+
+          try {
+            const response = await fetch("/api/products");
+
+            if (!response.ok) {
+              throw new Error("Failed to fetch products");
+            }
+
+            const products = await response.json();
+
+            container.innerHTML = "";
+
+            products.forEach(function (product) {
+              const productCard = `
+                        <li class="product-card">
+
+                            <h3>${product.name}</h3>
+
+                            <p>
+                                <strong>ID:</strong> ${product.id}
+                            </p>
+
+                            <p class="price">
+                                Rs. ${product.price}
+                            </p>
+
+                            <p>
+                                <strong>Category:</strong>
+                                ${product.category}
+                            </p>
+
+                        </li>
+                    `;
+
+              container.innerHTML += productCard;
+            });
+          } catch (error) {
+            container.innerHTML =
+              "<p>Unable to load products. Please try again.</p>";
+
+            console.error("Error:", error);
+          }
+        }
+
+        loadProducts();
+      </script>
+    </main>
+  </body>
+</html>
