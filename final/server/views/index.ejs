@@ -1,7 +1,86 @@
 <%- include('partials/header', {title}) %>
-<section class="intro" id="About"><img src="/images/display.jpg" alt="COCO BAR bakery treats"><div class="intro-text"><h2>Something Sweet Awaits!</h2><p>Freshly baked treats, made with love.</p></div></section>
-<main class="container py-5"><div id="load-error" class="alert alert-danger d-none" role="alert"></div>
-  <section class="mb-5" id="Cakes"><h2 class="category-title">Cakes</h2><div class="row g-4" id="cakes-list"></div></section>
-  <section class="mb-5" id="CupCakes"><h2 class="category-title">Cupcakes</h2><div class="row g-4" id="cupcakes-list"></div></section>
+
+<section class="intro" id="About">
+    <img src="/images/display.jpg" alt="COCO BAR bakery treats">
+
+    <div class="intro-text">
+        <h2>Something Sweet Awaits!</h2>
+        <p>Freshly baked treats, made with love.</p>
+    </div>
+</section>
+
+<main class="container py-5">
+
+    <% if (products.length === 0) { %>
+
+        <p class="text-center py-5">
+            No products available
+        </p>
+
+    <% } else { %>
+
+        <% categories.forEach(category => { %>
+
+            <section
+                class="mb-5"
+                id="<%= category.toLowerCase().replace(/\s+/g, '-') %>"
+            >
+
+                <h2 class="category-title">
+                    <%= category %>
+                </h2>
+
+                <div class="row g-4">
+
+                    <% products
+                        .filter(product => product.category === category)
+                        .forEach(product => { %>
+
+                        <div class="col-6 col-md-3">
+
+                            <div class="product-card">
+
+                                <img
+                                    src="/images/<%= product.image %>"
+                                    alt="<%= product.name %>"
+                                    class="product-image"
+                                >
+
+                                <div class="product-info">
+
+                                    <h3><%= product.name %></h3>
+
+                                    <p><%= product.category %></p>
+
+                                    <p class="price">
+                                        Rs. <%= Number(product.price).toFixed(2) %>
+                                    </p>
+
+                                    <a
+                                        href="/products/<%= product._id %>"
+                                        class="btn view-product"
+                                    >
+                                        View Product
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    <% }); %>
+
+                </div>
+
+            </section>
+
+        <% }); %>
+
+    <% } %>
+
 </main>
-<%- include('partials/footer') %><script src="/js/app.js" defer></script></body></html>
+
+<%- include('partials/footer') %>
+</body>
+</html>
