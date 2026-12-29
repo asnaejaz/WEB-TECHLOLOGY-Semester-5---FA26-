@@ -62,5 +62,19 @@
     "price": 500,
     "category": "Cupcakes",
     "image": "red-velvet-cupcake.jpg"
+  },
+  {
+    "name": "Chocolate Brownie",
+    "description": "Rich chocolate brownie with a soft fudgy centre.",
+    "price": 550,
+    "category": "Brownies",
+    "image": "chocolate-brownies.jpg"
+  },
+  {
+    "name": "Vanilla Brownie",
+    "description": "Soft and delicious vanilla-flavoured brownie.",
+    "price": 500,
+    "category": "Brownies",
+    "image": "vanilla-brownies.jfif"
   }
 ]
