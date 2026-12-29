@@ -1,0 +1,5 @@
+<%- include('partials/header', {title}) %>
+<main class="container py-5"><div class="row justify-content-center"><div class="col-lg-7"><h2 class="category-title mb-4">Checkout</h2>
+<form id="checkout-form" class="card p-4"><label class="form-label" for="address">Delivery Address</label><textarea class="form-control mb-2" id="address" name="address" required minlength="8"></textarea><div id="address-error" class="text-danger small mb-3"></div>
+<p class="text-muted">Your order will be linked to your logged-in account. Product prices are verified by the server.</p><button class="btn checkout-btn" type="submit">Place Order</button><p id="checkout-message" class="mt-3" role="status"></p></form>
+</div></div></main><%- include('partials/footer') %><script src="/js/checkout.js" defer></script></body></html>

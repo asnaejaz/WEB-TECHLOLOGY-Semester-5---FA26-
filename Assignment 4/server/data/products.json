@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Chocolate Cake",
+    "description": "Rich, moist and full of chocolate.",
+    "price": 2500,
+    "category": "Cakes",
+    "image": "chocolate-cake.jfif"
+  },
+  {
+    "id": 2,
+    "name": "Strawberry Cake",
+    "description": "Sweet strawberries with soft cream.",
+    "price": 2800,
+    "category": "Cakes",
+    "image": "strawberry-cake.jfif"
+  },
+  {
+    "id": 3,
+    "name": "Three Milk Cake",
+    "description": "Creamy milk-soaked bliss.",
+    "price": 3000,
+    "category": "Cakes",
+    "image": "three-milk-cake.jfif"
+  },
+  {
+    "id": 4,
+    "name": "Black Forest Cake",
+    "description": "Chocolate-cherry rich indulgence.",
+    "price": 3500,
+    "category": "Cakes",
+    "image": "black-forest-cake.jfif"
+  },
+  {
+    "id": 5,
+    "name": "Caramel Cupcake",
+    "description": "Golden buttery sweetness.",
+    "price": 400,
+    "category": "Cupcakes",
+    "image": "caramel-cupcake.jfif"
+  },
+  {
+    "id": 6,
+    "name": "Chocolate Cupcake",
+    "description": "Rich cocoa decadence.",
+    "price": 450,
+    "category": "Cupcakes",
+    "image": "chocolate-cupcake.jfif"
+  },
+  {
+    "id": 7,
+    "name": "Vanilla Cupcake",
+    "description": "Classic smooth elegance.",
+    "price": 350,
+    "category": "Cupcakes",
+    "image": "vanilla-cupcake.jfif"
+  },
+  {
+    "id": 8,
+    "name": "Red Velvet Cupcake",
+    "description": "Crimson velvet luxury.",
+    "price": 500,
+    "category": "Cupcakes",
+    "image": "red-velvet-cupcake.jpg"
+  }
+]
