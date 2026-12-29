@@ -3,6 +3,7 @@ require("dotenv").config();
 const express = require("express");
 const session = require("express-session");
 const { MongoStore } = require("connect-mongo");
+const flash = require("connect-flash");
 const path = require("path");
 
 const connectDB = require("./config/db");
@@ -46,10 +47,18 @@ connectDB()
           httpOnly: true,
           sameSite: "lax",
           secure: false,
-          maxAge: 1000 * 60 * 60 * 24,
+          maxAge: 1000 * 60 * 60,
         },
       }),
     );
+
+    app.use(flash());
+
+    app.use((req, res, next) => {
+      res.locals.success = req.flash("success");
+      res.locals.error = req.flash("error");
+      next();
+    });
 
     // Make logged-in user available in EJS
     app.use(exposeUser);
@@ -65,7 +74,9 @@ connectDB()
     });
 
     // Application routes
+    app.use("/", require("./routes/cart"));
     app.use("/", require("./routes/pages"));
+
     app.use("/api/products", require("./routes/api/products"));
     app.use("/api/auth", require("./routes/api/auth"));
     app.use("/api/orders", require("./routes/api/orders"));

@@ -1,3 +1,4 @@
+
 <%- include('partials/header', {title}) %>
 
 <section class="intro" id="About">
@@ -62,6 +63,20 @@
                                     >
                                         View Product
                                     </a>
+
+                                    <!-- Add to Cart Form -->
+                                    <form
+                                        action="/cart/add/<%= product._id %>"
+                                        method="POST"
+                                    >
+                                        <button
+                                            type="submit"
+                                            class="btn view-product"
+                                            <%= product.stock <= 0 ? "disabled" : "" %>
+                                        >
+                                            Add to Cart
+                                        </button>
+                                    </form>
 
                                 </div>
 
