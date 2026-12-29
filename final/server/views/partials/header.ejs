@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -55,7 +54,6 @@
 
                 <!-- Dynamic Database Categories -->
                 <% (categories || []).forEach(category => { %>
-
                     <li class="nav-item">
                         <a
                             class="nav-link"
@@ -64,38 +62,15 @@
                             <%= category %>
                         </a>
                     </li>
-
                 <% }); %>
 
             </ul>
 
-            <!-- Cart -->
+            <!-- Cart with Dynamic Count -->
             <a href="/cart" class="nav-link cart">
                 <i class="bi bi-cart3"></i>
-                <span id="cart-count">0</span>
+                <span id="cart-count"><%= cartCount || 0 %></span>
             </a>
-
-            <!-- Authentication Links -->
-            <% if (currentUser) { %>
-
-                <span class="nav-link">
-                    Hi, <%= currentUser.name %>
-                </span>
-
-                <button
-                    class="btn btn-sm btn-outline-light"
-                    id="logout-button"
-                >
-                    Logout
-                </button>
-
-            <% } else { %>
-
-                <a class="nav-link" href="/login">Login</a>
-
-                <a class="nav-link" href="/register">Register</a>
-
-            <% } %>
 
         </div>
     </div>
@@ -104,26 +79,22 @@
 <!-- Flash Messages -->
 <div class="container mt-3">
 
-    <% if (success && success.length > 0) { %>
+    <% if (flash && flash.success && flash.success.length > 0) { %>
 
-        <% success.forEach(message => { %>
-
+        <% flash.success.forEach(message => { %>
             <div class="alert alert-success text-center">
                 <%= message %>
             </div>
-
         <% }); %>
 
     <% } %>
 
-    <% if (error && error.length > 0) { %>
+    <% if (flash && flash.error && flash.error.length > 0) { %>
 
-        <% error.forEach(message => { %>
-
+        <% flash.error.forEach(message => { %>
             <div class="alert alert-danger text-center">
                 <%= message %>
             </div>
-
         <% }); %>
 
     <% } %>

@@ -19,7 +19,7 @@
 
         <% cartItems.forEach(item => { %>
 
-            <div class="product-card mb-4 p-3">
+            <div class="cart-item mb-4 p-3">
 
                 <div class="row align-items-center g-3">
 
@@ -29,7 +29,7 @@
                         <img
                             src="/images/<%= item.product.image %>"
                             alt="<%= item.product.name %>"
-                            class="img-fluid rounded"
+                            class="cart-image"
                         >
 
                     </div>
@@ -62,14 +62,14 @@
                                 name="qty"
                                 value="<%= item.qty %>"
                                 min="0"
-                                max="<%= Math.min(5, item.product.stock) %>"
+                                max="<%= Math.min(Q, item.product.stock) %>"
                                 class="form-control mb-2"
                                 required
                             >
 
                             <button
                                 type="submit"
-                                class="btn view-product"
+                                class="btn view-product w-100"
                             >
                                 Update
                             </button>
@@ -117,7 +117,7 @@
         <% }); %>
 
         <!-- Cart Summary -->
-        <div class="product-card p-4 mt-4">
+        <div class="cart-summary mt-4">
 
             <h4 class="category-title mb-3">
                 Order Summary
@@ -183,5 +183,3 @@
 </main>
 
 <%- include('partials/footer') %>
-</body>
-</html>

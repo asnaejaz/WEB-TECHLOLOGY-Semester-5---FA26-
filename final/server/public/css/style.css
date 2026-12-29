@@ -598,4 +598,4 @@ footer h3 {
 .form-control:focus, .form-select:focus { border-color: #c07854; box-shadow: 0 0 0 .2rem rgba(192,120,84,.18); }
 .checkout-btn { background: #711717; color: #fff8f0; border: 1px solid #711717; padding: .65rem 1.2rem; }
 .checkout-btn:hover { background: #4d1010; color: #fff8f0; }
-.product-card .add-to-cart { margin-left: 8px; }
+

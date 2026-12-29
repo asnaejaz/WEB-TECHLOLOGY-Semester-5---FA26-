@@ -1,80 +1,82 @@
 [
   {
-    "id": 1,
     "name": "Chocolate Cake",
     "description": "Rich, moist and full of chocolate.",
     "price": 2500,
     "category": "Cakes",
-    "image": "chocolate-cake.jfif"
+    "image": "chocolate-cake.jfif",
+    "stock": 10
   },
   {
-    "id": 2,
     "name": "Strawberry Cake",
     "description": "Sweet strawberries with soft cream.",
     "price": 2800,
     "category": "Cakes",
-    "image": "strawberry-cake.jfif"
+    "image": "strawberry-cake.jfif",
+    "stock": 10
   },
   {
-    "id": 3,
     "name": "Three Milk Cake",
     "description": "Creamy milk-soaked bliss.",
     "price": 3000,
     "category": "Cakes",
-    "image": "three-milk-cake.jfif"
+    "image": "three-milk-cake.jfif",
+    "stock": 10
   },
   {
-    "id": 4,
     "name": "Black Forest Cake",
     "description": "Chocolate-cherry rich indulgence.",
     "price": 3500,
     "category": "Cakes",
-    "image": "black-forest-cake.jfif"
+    "image": "black-forest-cake.jfif",
+    "stock": 10
   },
   {
-    "id": 5,
     "name": "Caramel Cupcake",
     "description": "Golden buttery sweetness.",
     "price": 400,
     "category": "Cupcakes",
-    "image": "caramel-cupcake.jfif"
+    "image": "caramel-cupcake.jfif",
+    "stock": 10
   },
   {
-    "id": 6,
     "name": "Chocolate Cupcake",
     "description": "Rich cocoa decadence.",
     "price": 450,
     "category": "Cupcakes",
-    "image": "chocolate-cupcake.jfif"
+    "image": "chocolate-cupcake.jfif",
+    "stock": 10
   },
   {
-    "id": 7,
     "name": "Vanilla Cupcake",
     "description": "Classic smooth elegance.",
     "price": 350,
     "category": "Cupcakes",
-    "image": "vanilla-cupcake.jfif"
+    "image": "vanilla-cupcake.jfif",
+    "stock": 10
   },
   {
-    "id": 8,
     "name": "Red Velvet Cupcake",
     "description": "Crimson velvet luxury.",
     "price": 500,
     "category": "Cupcakes",
-    "image": "red-velvet-cupcake.jpg"
+    "image": "red-velvet-cupcake.jpg",
+    "stock": 3
   },
   {
     "name": "Chocolate Brownie",
     "description": "Rich chocolate brownie with a soft fudgy centre.",
     "price": 550,
     "category": "Brownies",
-    "image": "chocolate-brownies.jpg"
+    "image": "chocolate-brownies.jpg",
+    "stock": 10
   },
   {
     "name": "Vanilla Brownie",
     "description": "Soft and delicious vanilla-flavoured brownie.",
     "price": 500,
     "category": "Brownies",
-    "image": "vanilla-brownies.jfif"
+    "image": "vanilla-brownies.jfif",
+    "stock": 0
   }
 ]
